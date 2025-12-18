@@ -1,0 +1,104 @@
+/* MAIN GRID */
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: 40px repeat(6, 110px); /* 👈 header row shorter */
+  gap: 1px;
+  /* background-color: #fbfcfe; */
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+/* DAY HEADER ROW */
+.day-header {
+  background: #2a4e72;
+  font-weight: 600;
+  font-size: 13px;
+  text-align: center;
+  border-radius: 10px;
+  color: #f3f5fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* DAY CELL */
+.day-cell {
+  background: #EEEEEE;
+  padding: 8px;
+  border: 1px solid #ddd;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: background 0.2s ease;
+}
+
+/* EMPTY CELLS */
+.day-cell.empty {
+  background: #f9fafb;
+}
+
+/* HOVER */
+.day-cell:hover {
+  background: #325a76;
+  cursor: pointer;
+}
+
+.day-cell:hover .date-number {
+  color: #f5f5dc; /* classic beige */
+}
+
+
+/* DATE NUMBER */
+.date-number {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3a67a1;
+  margin-bottom: 4px;
+}
+
+/* TODAY */
+.day-cell.today {
+  background: #768fe1;
+  border: 2px solid #2027ef0f;
+}
+
+.day-cell.today .date-number {
+  color: #4f46e5;
+}
+
+/* EVENT CHIP */
+.event {
+  background: linear-gradient(135deg, #6366f1, #818cf8);
+  color: #160505;
+  font-size: 12px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  margin-top: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* INTERNAL SCROLL ONLY */
+.day-cell {
+  scrollbar-width: thin;
+  color: aliceblue;
+  border-color: #1B3C53;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color:#faf9f8;
+}
+
+.day-cell::-webkit-scrollbar {
+  width: 4px;
+}
+
+.day-cell::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 4px;
+}

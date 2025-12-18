@@ -1,0 +1,85 @@
+[
+  { "id": 1, "title": "New Year Planning", "date": "2025-01-03", "time": "10:00", "duration": 60 },
+  { "id": 2, "title": "Project Kickoff", "date": "2025-01-07", "time": "11:30", "duration": 90 },
+  { "id": 3, "title": "Team Sync", "date": "2025-01-12", "time": "15:00", "duration": 45 },
+  { "id": 4, "title": "Client Review", "date": "2025-01-18", "time": "14:00", "duration": 60 },
+  { "id": 5, "title": "Sprint Retrospective", "date": "2025-01-25", "time": "16:00", "duration": 45 },
+
+  { "id": 6, "title": "Budget Discussion", "date": "2025-02-02", "time": "10:30", "duration": 60 },
+  { "id": 7, "title": "Tech Talk", "date": "2025-02-06", "time": "13:00", "duration": 45 },
+  { "id": 8, "title": "Product Demo", "date": "2025-02-11", "time": "15:00", "duration": 60 },
+  { "id": 9, "title": "Client Call", "date": "2025-02-17", "time": "11:00", "duration": 30 },
+  { "id": 10, "title": "Team Lunch", "date": "2025-02-22", "time": "13:30", "duration": 90 },
+
+  { "id": 11, "title": "Quarter Planning", "date": "2025-03-03", "time": "10:00", "duration": 90 },
+  { "id": 12, "title": "Code Review", "date": "2025-03-07", "time": "14:00", "duration": 60 },
+  { "id": 13, "title": "Design Meeting", "date": "2025-03-12", "time": "11:00", "duration": 45 },
+  { "id": 14, "title": "Client Feedback", "date": "2025-03-18", "time": "16:00", "duration": 30 },
+  { "id": 15, "title": "Sprint Demo", "date": "2025-03-26", "time": "15:30", "duration": 60 },
+
+  { "id": 16, "title": "Roadmap Review", "date": "2025-04-02", "time": "10:00", "duration": 60 },
+  { "id": 17, "title": "HR Meeting", "date": "2025-04-06", "time": "12:00", "duration": 45 },
+  { "id": 18, "title": "Architecture Discussion", "date": "2025-04-11", "time": "14:30", "duration": 90 },
+  { "id": 19, "title": "Client Presentation", "date": "2025-04-17", "time": "11:00", "duration": 60 },
+  { "id": 20, "title": "Sprint Planning", "date": "2025-04-24", "time": "16:00", "duration": 45 },
+
+  { "id": 21, "title": "Team Standup", "date": "2025-05-03", "time": "10:00", "duration": 30 },
+  { "id": 22, "title": "Feature Review", "date": "2025-05-07", "time": "13:00", "duration": 60 },
+  { "id": 23, "title": "UX Testing", "date": "2025-05-12", "time": "15:00", "duration": 90 },
+  { "id": 24, "title": "Client Call", "date": "2025-05-18", "time": "11:30", "duration": 30 },
+  { "id": 25, "title": "Sprint Retro", "date": "2025-05-26", "time": "16:00", "duration": 45 },
+
+  { "id": 26, "title": "Mid-Year Review", "date": "2025-06-02", "time": "10:00", "duration": 90 },
+  { "id": 27, "title": "Security Audit", "date": "2025-06-06", "time": "14:00", "duration": 60 },
+  { "id": 28, "title": "Client Demo", "date": "2025-06-11", "time": "15:30", "duration": 60 },
+  { "id": 29, "title": "Tech Workshop", "date": "2025-06-17", "time": "11:00", "duration": 120 },
+  { "id": 30, "title": "Sprint Planning", "date": "2025-06-25", "time": "16:00", "duration": 45 },
+
+
+  { "id": 31, "title": "Team Meeting", "date": "2025-07-03", "time": "10:00", "duration": 60 },
+  { "id": 32, "title": "Client Review", "date": "2025-07-07", "time": "14:00", "duration": 45 },
+  { "id": 33, "title": "Product Brainstorm", "date": "2025-07-12", "time": "11:00", "duration": 90 },
+  { "id": 34, "title": "Design Sync", "date": "2025-07-18", "time": "15:00", "duration": 45 },
+  { "id": 35, "title": "Sprint Demo", "date": "2025-07-26", "time": "16:00", "duration": 60 },
+
+
+  { "id": 36, "title": "Release Planning", "date": "2025-08-02", "time": "10:00", "duration": 60 },
+  { "id": 37, "title": "Code Freeze", "date": "2025-08-06", "time": "12:00", "duration": 30 },
+  { "id": 38, "title": "Client Call", "date": "2025-08-11", "time": "14:30", "duration": 30 },
+  { "id": 39, "title": "QA Review", "date": "2025-08-18", "time": "11:00", "duration": 60 },
+  { "id": 40, "title": "Sprint Retro", "date": "2025-08-24", "time": "16:00", "duration": 45 },
+
+ 
+  { "id": 41, "title": "Quarter Kickoff", "date": "2025-09-03", "time": "10:00", "duration": 90 },
+  { "id": 42, "title": "Stakeholder Meeting", "date": "2025-09-07", "time": "11:30", "duration": 60 },
+  { "id": 43, "title": "UX Review", "date": "2025-09-12", "time": "15:00", "duration": 45 },
+  { "id": 44, "title": "Client Demo", "date": "2025-09-18", "time": "14:00", "duration": 60 },
+  { "id": 45, "title": "Sprint Planning", "date": "2025-09-26", "time": "16:00", "duration": 45 },
+
+
+  { "id": 46, "title": "Tech Upgrade", "date": "2025-10-02", "time": "10:00", "duration": 120 },
+  { "id": 47, "title": "Team Sync", "date": "2025-10-07", "time": "11:00", "duration": 45 },
+  { "id": 48, "title": "Client Feedback", "date": "2025-10-12", "time": "15:00", "duration": 30 },
+  { "id": 49, "title": "Design Review", "date": "2025-10-18", "time": "14:00", "duration": 60 },
+  { "id": 50, "title": "Sprint Demo", "date": "2025-10-25", "time": "16:00", "duration": 60 },
+
+
+  { "id": 51, "title": "Roadmap Planning", "date": "2025-11-03", "time": "10:00", "duration": 90 },
+  { "id": 52, "title": "Client Call", "date": "2025-11-07", "time": "11:30", "duration": 30 },
+  { "id": 53, "title": "Code Review", "date": "2025-11-12", "time": "14:00", "duration": 60 },
+  { "id": 54, "title": "UX Testing", "date": "2025-11-18", "time": "15:00", "duration": 90 },
+  { "id": 55, "title": "Sprint Retro", "date": "2025-11-26", "time": "16:00", "duration": 45 },
+
+ 
+  { "id": 56, "title": "Year-End Review", "date": "2025-12-02", "time": "10:00", "duration": 120 },
+  { "id": 57, "title": "Client Meeting", "date": "2025-12-06", "time": "11:00", "duration": 60 },
+  { "id": 58, "title": "Team Celebration", "date": "2025-12-12", "time": "15:00", "duration": 120 },
+  { "id": 59, "title": "Planning 2026", "date": "2025-12-18", "time": "10:00", "duration": 90 },
+  { "id": 60, "title": "Sprint Closure", "date": "2025-12-26", "time": "16:00", "duration": 45 },
+  
+  { "id": 61, "title": "Mid-Year Review", "date": "2025-12-02", "time": "10:00", "duration": 90 },
+  { "id": 62, "title": "Security Audit", "date": "2025-12-06", "time": "14:00", "duration": 60 },
+  { "id": 63, "title": "Client Demo", "date": "2025-12-11", "time": "15:30", "duration": 60 },
+  { "id": 64, "title": "Tech Workshop", "date": "2025-12-18", "time": "13:00", "duration": 120 },
+  { "id": 65, "title": "Sprint Planning", "date": "2025-12-25", "time": "16:00", "duration": 45 }
+]

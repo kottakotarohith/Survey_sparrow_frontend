@@ -1,0 +1,83 @@
+/* BACKDROP */
+.overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* POPUP */
+.overlay-content {
+  background: #ffffff;
+  width: 600px;
+  max-height: 80vh;
+  border-radius: 16px;
+  padding: 20px;
+  overflow-y: auto;
+  animation: scaleIn 0.25s ease;
+}
+
+/* TITLE */
+.overlay-content h2 {
+  margin-bottom: 15px;
+  color: #1A2A4F;
+}
+
+/* EVENTS LIST */
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* EVENT CARD */
+.overlay-event {
+  display: flex;
+  gap: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f5f6fa;
+  transition: background 0.2s ease;
+}
+
+.overlay-event:hover {
+  background: #e9ecf5;
+}
+
+/* DATE */
+.event-date {
+  font-weight: bold;
+  color: #4f46e5;
+  min-width: 90px;
+}
+
+/* DETAILS */
+.event-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-title {
+  font-weight: 600;
+  color: #1A2A4F;
+}
+
+.event-time {
+  font-size: 12px;
+  color: #555;
+}
+
+/* ANIMATION */
+@keyframes scaleIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
